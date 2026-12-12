@@ -6,7 +6,7 @@ const SUBJ_COL=['#c11a1a','#2f9e44','#f59f00','#8c5230','#e6dec8','#339af0','#7d
 const sc=s=>{const i=POST_SUBJECTS.indexOf(s);return SUBJ_COL[Math.max(0,i)%SUBJ_COL.length]};
 const isLightCol=c=>{const h=c.replace('#','');if(h.length!==6)return false;const r=parseInt(h.slice(0,2),16),g=parseInt(h.slice(2,4),16),b=parseInt(h.slice(4,6),16);return(r*299+g*587+b*114)/1000>185};
 const TYPES=['Performance Task','Mini Task','Assignment','Reminder','Announcement'];
-const TC={'Performance Task':'#f76707','Mini Task':'#37b24d','Assignment':'#4c6ef5','Reminder':'#cc5de8','Announcement':'#15aabf'};
+const TC={'Performance Task':'#ffffff','Mini Task':'#ffffff','Assignment':'#ffffff','Reminder':'#ffffff','Announcement':'#ffffff'};
 const ROLES={student:'Student',officer:'Class officer',teacher:'Teacher',adviser:'Adviser',admin:'Admin'};
 const ACC=[['Indigo','#3b5bdb'],['Rose','#e03a6f'],['Green','#1f9d6b'],['Orange','#e8590c'],['Violet','#8b3fd9'],['Teal','#0c8599']];
 const STAT={online:'Online',idle:'Idle',dnd:'Do not disturb',offline:'Offline'};
