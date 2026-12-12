@@ -63,7 +63,7 @@ const hash=async(id,pw)=>{const b=await crypto.subtle.digest('SHA-256',new TextE
 const save_=()=>LS.set('cw_cfg',cfg);
 const reduced=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* Optional: paste your Supabase Project URL and anon/publishable key here so classmates never see the connect page. */
-const SUPA={url:'',key:''};
+const SUPA={url:'https://qrzjmhuxkjijudxdmqlu.supabase.co',key:'sb_publishable_Wvn3YGkuJlq9NRuElHmuFw_oSDTAIIW'};
 const sbCfg=()=>({url:(SUPA.url||cfg.url||'').trim().replace(/\/+$/,''),key:(SUPA.key||cfg.key||'').trim()});
 const hasGist=()=>{const c=sbCfg();return!!(c.url&&c.key)};
 
