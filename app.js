@@ -1208,7 +1208,7 @@ const stackDetailSheet=(st,u)=>{
     </div>
     <div class="dbody">
       <div class="stack-sheet-bar">
-        <span class="note">Tap any card to open details${canEditSt?' or remove it from this stack':''}.</span>
+        <span class="note">Tap any card to open details${canEditSt?'':''}.</span>
         ${canEditSt?`<button type="button" class="btn ghost sm" onclick="ungroupStack('${st.id}')">${ic('ungroup',15)} Ungroup all</button>`:''}
       </div>
       <div class="grid stack-grid">
