@@ -9,7 +9,7 @@ const TYPES=['Performance Task','Mini Task','Assignment','Reminder','Announcemen
 const TASK_TYPES=['Performance Task','Mini Task','Assignment'];
 const isTaskType=t=>TASK_TYPES.includes(t);
 const shortType=t=>t==='Performance Task'?'PETA':t;
-const TC={'Performance Task':'#f76707','Mini Task':'#37b24d','Assignment':'#4c6ef5','Reminder':'#cc5de8','Announcement':'#15aabf'};
+const TC={'Performance Task':'#ffffff','Mini Task':'#ffffff','Assignment':'#ffffff','Reminder':'#ffffff','Announcement':'#ffffff'};
 const ROLES={student:'Student',officer:'Class officer',teacher:'Teacher',adviser:'Adviser',admin:'Admin'};
 const ACC=[['Indigo','#3b5bdb'],['Rose','#e03a6f'],['Green','#1f9d6b'],['Orange','#e8590c'],['Violet','#8b3fd9'],['Teal','#0c8599']];
 const STAT={online:'Online',idle:'Idle',dnd:'Do not disturb',offline:'Offline'};
@@ -79,7 +79,7 @@ const hash=async(id,pw)=>{const b=await crypto.subtle.digest('SHA-256',new TextE
 const save_=()=>LS.set('cw_cfg',cfg);
 const reduced=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* Optional: paste your Supabase Project URL and anon/publishable key here so classmates never see the connect page. */
-const SUPA={url:'',key:''};
+const SUPA={url:'https://qrzjmhuxkjijudxdmqlu.supabase.co',key:'sb_publishable_Wvn3YGkuJlq9NRuElHmuFw_oSDTAIIW'};
 const sbCfg=()=>({url:(SUPA.url||cfg.url||'').trim().replace(/\/+$/,''),key:(SUPA.key||cfg.key||'').trim()});
 const hasGist=()=>{const c=sbCfg();return!!(c.url&&c.key)};
 
